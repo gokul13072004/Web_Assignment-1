@@ -1,0 +1,204 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f5f7fa;
+}
+
+#container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+#header {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 3px solid #004080;
+}
+
+#header h1 {
+  color: #004080;
+  font-size: 2em;
+}
+
+.tagline {
+  font-style: italic;
+  color: #555;
+  margin-top: 8px;
+}
+
+/* Navigation */
+#nav ul {
+  list-style: none;
+  text-align: center;
+  background: #004080;
+  padding: 10px 0;
+  margin-bottom: 20px;
+}
+
+#nav ul li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+#nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 6px 10px;
+}
+
+#nav ul li a:hover,
+#nav ul li a.active {
+  background: #fff;
+  color: #004080;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+/* Content */
+#content {
+  flex: 1;
+  padding: 20px;
+}
+
+#content h2 {
+  margin-bottom: 15px;
+  color: #004080;
+}
+
+#content h3 {
+  margin-top: 20px;
+  color: #333;
+}
+
+#content p,
+#content li {
+  margin-bottom: 10px;
+}
+
+ul.columns {
+  columns: 2;
+  -webkit-columns: 2;
+  -moz-columns: 2;
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Project Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.card {
+  background: #f0f6ff;
+  border: 1px solid #ccddee;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.card h3,
+.card h4 {
+  color: #004080;
+  margin-bottom: 8px;
+}
+
+.muted {
+  color: #666;
+  font-size: 0.9em;
+}
+
+/* Call-to-action buttons */
+.button {
+  display: inline-block;
+  background: #004080;
+  color: #fff;
+  padding: 10px 15px;
+  margin: 8px 5px 0 0;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.button.secondary {
+  background: #555;
+}
+
+.button:hover {
+  background: #003060;
+  transition: 0.3s;
+}
+
+/* Forms */
+form {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-row {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #bbb;
+  border-radius: 5px;
+}
+
+button {
+  background: #004080;
+  color: #fff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #003060;
+}
+
+/* Footer */
+#footer {
+  text-align: center;
+  padding: 15px;
+  border-top: 2px solid #ddd;
+  font-size: 0.9em;
+  color: #444;
+  margin-top: 20px;
+}
+
+#footer span#year {
+  font-weight: bold;
+}
+
+/* Validator badge */
+.validator {
+  margin-top: 20px;
+  text-align: center;
+}
